@@ -86,7 +86,8 @@ El workflow no genera ni sobrescribe `/var/www/promacson/.env`; la configuració
 ## Frontend
 
 ```env
-NEXT_PUBLIC_API_URL=https://jp-enterprise.tail5cbc3e.ts.net
+# Origen público del API (sin /api/v1 ni barra final); en local: http://localhost:4000
+NEXT_PUBLIC_API_URL=https://<dominio-publico-del-api>
 ```
 
 ## Imágenes
